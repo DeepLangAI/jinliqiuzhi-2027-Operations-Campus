@@ -1,7 +1,7 @@
 name: 每日更新岗位清单
 on:
   schedule:
-    - cron: '21 1 * * *' # 北京时间每天 9 点 21 分，各清单仓库错开调接口
+    - cron: '30 1 * * *' # 北京时间每天 9 点 30 分，各清单仓库错开调接口
   workflow_dispatch:
 permissions:
   contents: write
