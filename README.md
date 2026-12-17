@@ -2,7 +2,7 @@
 
 最近 30 天企业官网新发布的运营客服方向的校招岗位（含新媒体运营、电商运营、直播运营、客服等岗位），共 62 个，每天自动更新。
 
-最近更新：2026-12-16（北京时间）
+最近更新：2026-12-17（北京时间）
 
 > 一份简历批量投递这些岗位：[锦鲤求职 AI 自动网申](https://jinliqiuzhi.com/auto-apply.html?utm_source=github&utm_medium=readme_cta&utm_campaign=2027_operations_campus)，AI 帮你在企业官网填表，登录、验证码和最终提交由你本人确认。
 
@@ -32,13 +32,15 @@
 
 ## 目录
 
-- [客服](#客服)（38）
-- [运营](#运营)（24）
+- [客服](#客服)（40）
+- [运营](#运营)（22）
 
 ## 客服
 
 | 公司 | 岗位 | 城市 | 发布日 | 截止 | 投递 |
 |---|---|---|---|---|---|
+| 民生人寿保险 | 2027级管理培训生（消费者权益保护类） | 上海 | 2026-12-16 | — | [投递](https://jinliqiuzhi.com/jobs/1212226.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_campus&utm_content=%E5%AE%A2%E6%9C%8D) |
+| 中国联合航空 | 2027年度中国联合航空有限公司客运服务校园招聘 | 北京 | 2026-12-15 | — | [投递](https://jinliqiuzhi.com/jobs/1212140.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_campus&utm_content=%E5%AE%A2%E6%9C%8D) |
 | 柠檬微趣 | 校招 运营支持 | 北京 | 2026-12-14 | — | [投递](https://jinliqiuzhi.com/jobs/1207305.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_campus&utm_content=%E5%AE%A2%E6%9C%8D) |
 | 人保寿险安徽省分公司 | 人保寿险-安徽省分公司-省本部消保部-回访管理岗/双录质检管理岗-2027届校招(J81093) | 合肥 | 2026-12-14 | — | [投递](https://jinliqiuzhi.com/jobs/1208264.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_campus&utm_content=%E5%AE%A2%E6%9C%8D) |
 | 广东好太太集团 | 售中客服岗（2027届校招） | 广州 | 2026-12-10 | — | [投递](https://jinliqiuzhi.com/jobs/1201854.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_campus&utm_content=%E5%AE%A2%E6%9C%8D) |
@@ -91,7 +93,6 @@
 | 伊利 | 伊利2027届校招-电商培训生（成人营养品北京） | 北京 | 2026-12-04 | — | [投递](https://jinliqiuzhi.com/jobs/1191765.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_campus&utm_content=%E8%BF%90%E8%90%A5) |
 | 阿里巴巴 | 盒马星管培生（线上运营方向） | 上海 | 2026-12-01 | — | [投递](https://jinliqiuzhi.com/jobs/1187188.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_campus&utm_content=%E8%BF%90%E8%90%A5) |
 | 阿里巴巴 | 盒马星管培生（品类营销方向） | 上海 | 2026-12-01 | — | [投递](https://jinliqiuzhi.com/jobs/1187190.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_campus&utm_content=%E8%BF%90%E8%90%A5) |
-| 安踏体育 | 安踏成人-电商商品运营岗（2027届） | 厦门 | 2026-11-28 | — | [投递](https://jinliqiuzhi.com/jobs/1178726.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_campus&utm_content=%E8%BF%90%E8%90%A5) |
 | 思特奇 | 运营岗00161070 | 北京 | 2026-11-27 | — | [投递](https://jinliqiuzhi.com/jobs/1201101.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_campus&utm_content=%E8%BF%90%E8%90%A5) |
 | 中免日上互联科技 | 运营专员 | 上海 | 2026-11-25 | — | [投递](https://jinliqiuzhi.com/jobs/1172158.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_campus&utm_content=%E8%BF%90%E8%90%A5) |
 | 哈啰出行 | 【英才2027】业务运营（蓝莓骑行）-两轮出行事业部-上海(J21907) | 上海 | 2026-11-25 | — | [投递](https://jinliqiuzhi.com/jobs/1169546.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_campus&utm_content=%E8%BF%90%E8%90%A5) |
@@ -105,7 +106,6 @@
 | TCL | 电商运营管培生-日语 | 深圳 | 2026-11-24 | — | [投递](https://jinliqiuzhi.com/jobs/1168577.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_campus&utm_content=%E8%BF%90%E8%90%A5) |
 | 中国新闻发展有限责任公司河南分公司 | 营销运营 | — | 2026-11-24 | — | [投递](https://jinliqiuzhi.com/jobs/1168225.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_campus&utm_content=%E8%BF%90%E8%90%A5) |
 | 绿源集团控股 | 电商运营(J11359) | 金华 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1158266.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_campus&utm_content=%E8%BF%90%E8%90%A5) |
-| 精臣 | 2027校招-国内电商运营 | 武汉 | 2026-11-17 | — | [投递](https://jinliqiuzhi.com/jobs/1150515.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_campus&utm_content=%E8%BF%90%E8%90%A5) |
 
 ## 说明
 
