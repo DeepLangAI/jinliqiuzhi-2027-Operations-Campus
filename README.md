@@ -1,8 +1,8 @@
 # 2027 运营客服校招岗位清单（每日更新）
 
-最近 30 天企业官网新发布的运营客服方向的校招岗位（含新媒体运营、电商运营、直播运营、客服等岗位），共 62 个，每天自动更新。
+最近 30 天企业官网新发布的运营客服方向的校招岗位（含新媒体运营、电商运营、直播运营、客服等岗位），共 61 个，每天自动更新。
 
-最近更新：2026-12-17（北京时间）
+最近更新：2026-12-18（北京时间）
 
 > 一份简历批量投递这些岗位：[锦鲤求职 AI 自动网申](https://jinliqiuzhi.com/auto-apply.html?utm_source=github&utm_medium=readme_cta&utm_campaign=2027_operations_campus)，AI 帮你在企业官网填表，登录、验证码和最终提交由你本人确认。
 
@@ -28,17 +28,18 @@
 | 电气自动化 | [电气自动化校招](https://github.com/DeepLangAI/jinliqiuzhi-2027-Electrical-Campus) | — |
 | 汽车 | [汽车校招](https://github.com/DeepLangAI/jinliqiuzhi-2027-Automotive-Campus) | — |
 | 生物医药 | [生物医药校招](https://github.com/DeepLangAI/jinliqiuzhi-2027-Biopharma-Campus) | — |
-| 全部方向 | [近 7 天新岗位汇总](https://github.com/DeepLangAI/jinliqiuzhi-2027-Campus-Jobs) | |
+| 全部方向 | [近 7 天新岗位汇总（校招/社招/实习）](https://github.com/DeepLangAI/jinliqiuzhi-2027-Jobs) | |
 
 ## 目录
 
-- [客服](#客服)（40）
+- [客服](#客服)（39）
 - [运营](#运营)（22）
 
 ## 客服
 
 | 公司 | 岗位 | 城市 | 发布日 | 截止 | 投递 |
 |---|---|---|---|---|---|
+| 中国平安 | 0271EV-网格座席 | 西安 | 2026-12-17 | — | [投递](https://jinliqiuzhi.com/jobs/1214708.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_campus&utm_content=%E5%AE%A2%E6%9C%8D) |
 | 民生人寿保险 | 2027级管理培训生（消费者权益保护类） | 上海 | 2026-12-16 | — | [投递](https://jinliqiuzhi.com/jobs/1212226.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_campus&utm_content=%E5%AE%A2%E6%9C%8D) |
 | 中国联合航空 | 2027年度中国联合航空有限公司客运服务校园招聘 | 北京 | 2026-12-15 | — | [投递](https://jinliqiuzhi.com/jobs/1212140.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_campus&utm_content=%E5%AE%A2%E6%9C%8D) |
 | 柠檬微趣 | 校招 运营支持 | 北京 | 2026-12-14 | — | [投递](https://jinliqiuzhi.com/jobs/1207305.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_campus&utm_content=%E5%AE%A2%E6%9C%8D) |
@@ -77,8 +78,6 @@
 | 绿源集团控股 | 服务工程师（海外）(J11357) | 金华 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1158268.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_campus&utm_content=%E5%AE%A2%E6%9C%8D) |
 | 绿源集团控股 | 服务经理(J11356) | 金华 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1158269.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_campus&utm_content=%E5%AE%A2%E6%9C%8D) |
 | 蜂巢能源 | 校招-售后岗 | 保定 | 2026-11-19 | — | [投递](https://jinliqiuzhi.com/jobs/1158059.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_campus&utm_content=%E5%AE%A2%E6%9C%8D) |
-| 领充新能源科技 | 大客户服务管理 | 西安 | 2026-11-19 | — | [投递](https://jinliqiuzhi.com/jobs/1154554.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_campus&utm_content=%E5%AE%A2%E6%9C%8D) |
-| 携程 | Customer Advisor_EN（27届） | 南通 | 2026-11-18 | — | [投递](https://jinliqiuzhi.com/jobs/1153530.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_campus&utm_content=%E5%AE%A2%E6%9C%8D) |
 
 ## 运营
 
